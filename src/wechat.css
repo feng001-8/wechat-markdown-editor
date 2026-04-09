@@ -1,0 +1,139 @@
+/* 微信公众号专用基础排版样式 */
+.markdown-body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  color: #333;
+  letter-spacing: 0.05em;
+  padding: 16px;
+  background-color: #ffffff;
+}
+
+.markdown-body p {
+  margin: 0 0 20px 0;
+  text-align: justify;
+}
+
+.markdown-body h1 {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 30px 0 15px 0;
+  color: #1a1a1a;
+  text-align: center;
+}
+
+.markdown-body h2 {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 28px 0 12px 0;
+  color: #2c3e50;
+  border-left: 4px solid #3b82f6;
+  padding-left: 10px;
+}
+
+.markdown-body h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 24px 0 12px 0;
+  color: #3b82f6;
+}
+
+.markdown-body strong {
+  color: #e67e22;
+  font-weight: bold;
+}
+
+.markdown-body em {
+  color: #888;
+  font-style: italic;
+}
+
+.markdown-body blockquote {
+  margin: 20px 0;
+  padding: 15px 15px 15px 20px;
+  background-color: #f8f9fa;
+  border-left: 4px solid #3b82f6;
+  color: #666;
+  font-size: 15px;
+  border-radius: 4px;
+}
+
+.markdown-body blockquote p {
+  margin: 0;
+}
+
+.markdown-body ul, .markdown-body ol {
+  margin: 0 0 20px 0;
+  padding-left: 30px;
+  color: #333;
+}
+
+.markdown-body li {
+  margin-bottom: 8px;
+}
+
+.markdown-body img {
+  display: block;
+  max-width: 100%;
+  margin: 20px auto;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.markdown-body a {
+  color: #3b82f6;
+  text-decoration: none;
+  border-bottom: 1px solid #3b82f6;
+}
+
+.markdown-body hr {
+  border: 0;
+  border-top: 1px dashed #e0e0e0;
+  margin: 30px 0;
+}
+
+.markdown-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.markdown-body th, .markdown-body td {
+  border: 1px solid #e0e0e0;
+  padding: 10px;
+  text-align: left;
+}
+
+.markdown-body th {
+  background-color: #f8f9fa;
+  font-weight: bold;
+  color: #333;
+}
+
+.markdown-body code {
+  font-family: Consolas, Monaco, "Andale Mono", "Ubuntu Mono", monospace;
+  background-color: #f1f3f5;
+  padding: 2px 4px;
+  border-radius: 4px;
+  color: #d63200;
+  font-size: 14px;
+}
+
+.markdown-body pre {
+  background-color: #f6f8fa;
+  color: #24292e;
+  padding: 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 20px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.markdown-body pre code {
+  background-color: transparent;
+  padding: 0;
+  color: inherit;
+  border-radius: 0;
+}
